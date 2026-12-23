@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahil Khurdi | Tech Portfolio</title>
+
+  <!-- Link to our external CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 1. NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="logo">
+        <span class="logo-badge">SK</span>
+        <span>Sahil Khurdi</span>
+      </a>
+
+      <!-- Navigation links -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- Theme button and mobile menu button -->
+      <div class="nav-actions">
+        <button id="themeToggle" class="btn-outline" title="Switch theme">Light Mode</button>
+        <button id="menuToggle" class="menu-btn" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="pill">Thapar Institute of Engineering &amp; Technology</span>
+        <h1>Hi, I'm <span class="highlight">Sahil Khurdi</span></h1>
+        <p class="typing-line">&gt; <span id="typingText">Tech Student at Thapar</span><span class="cursor">|</span></p>
+        <p class="bio">
+          I'm a technology student at Thapar passionate about web development, coding, and building clean, interactive projects.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#education" class="btn-primary">View Academics</a>
+          <a href="#contact" class="btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <!-- Quick summary card -->
+      <div class="profile-card">
+        <div class="avatar">SK</div>
+        <h2>Sahil Khurdi</h2>
+        <p class="subtitle">Tech &amp; Engineering • Thapar</p>
+
+        <div class="stats-row">
+          <div class="stat-box">
+            <strong>Thapar</strong>
+            <span>University</span>
+          </div>
+          <div class="stat-box">
+            <strong>88.8%</strong>
+            <span>Class 10</span>
+          </div>
+          <div class="stat-box">
+            <strong>83.4%</strong>
+            <span>Class 12</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. EDUCATION SECTION -->
+  <section id="education" class="section alt-bg">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <p class="section-subtitle">My academic milestones so far</p>
+
+      <div class="cards-grid">
+        <!-- College Card -->
+        <div class="card">
+          <span class="tag">University</span>
+          <h3>Thapar Institute of Engineering &amp; Technology</h3>
+          <p class="muted">Technology &amp; Engineering • Patiala</p>
+          <p>Building strong fundamentals in software development, algorithms, and modern tech.</p>
+        </div>
+
+        <!-- Class 12 Card -->
+        <div class="card">
+          <span class="tag">Senior Secondary</span>
+          <h3>Class 12 Marks</h3>
+          <div class="score-row">
+            <span>Board Aggregate</span>
+            <strong class="score">83.4%</strong>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width: 83.4%;"></div>
+          </div>
+        </div>
+
+        <!-- Class 10 Card -->
+        <div class="card">
+          <span class="tag">Secondary School</span>
+          <h3>Class 10 Marks</h3>
+          <div class="score-row">
+            <span>Board Aggregate</span>
+            <strong class="score">88.8%</strong>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width: 88.8%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SKILLS SECTION (WITH INTERACTIVE FILTERS) -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">Tech Skills</h2>
+      <p class="section-subtitle">Click a category to filter skills</p>
+
+      <!-- Filter buttons -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Dev</button>
+        <button class="filter-btn" data-filter="programming">Programming</button>
+      </div>
+
+      <!-- Skill cards -->
+      <div class="skills-grid" id="skillsGrid">
+        <div class="skill-card" data-category="web">
+          <h3>HTML5</h3>
+          <p>Page structure &amp; semantic tags</p>
+        </div>
+        <div class="skill-card" data-category="web">
+          <h3>CSS3</h3>
+          <p>Flexbox, Grid &amp; responsive design</p>
+        </div>
+        <div class="skill-card" data-category="web">
+          <h3>JavaScript</h3>
+          <p>DOM manipulation &amp; interactivity</p>
+        </div>
+        <div class="skill-card" data-category="programming">
+          <h3>C / C++</h3>
+          <p>Core programming &amp; DSA</p>
+        </div>
+        <div class="skill-card" data-category="programming">
+          <h3>Python</h3>
+          <p>Scripting &amp; problem solving</p>
+        </div>
+        <div class="skill-card" data-category="programming">
+          <h3>Git &amp; GitHub</h3>
+          <p>Version control &amp; collaboration</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PROJECTS SECTION -->
+  <section id="projects" class="section alt-bg">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">Starter project cards you can easily edit in index.html</p>
+
+      <div class="cards-grid">
+        <div class="card">
+          <span class="tag">Web</span>
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive portfolio built with separate HTML, CSS, and JavaScript files featuring dark/light mode and interactive filters.</p>
+        </div>
+
+        <div class="card">
+          <span class="tag">Project Slot</span>
+          <h3>Your Next Tech Project</h3>
+          <p>Replace this text in index.html with a real project you build at Thapar, such as a calculator, weather app, or DSA tool.</p>
+        </div>
+
+        <div class="card">
+          <span class="tag">Project Slot</span>
+          <h3>Campus / Coding Tool</h3>
+          <p>Use this card to showcase another software project, hackathon build, or GitHub repository.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. CONTACT SECTION -->
+  <section id="contact" class="section">
+    <div class="container contact-wrap">
+      <h2 class="section-title">Contact Me</h2>
+      <p class="section-subtitle">Send a quick message using the form below</p>
+
+      <form id="contactForm" class="contact-form">
+        <input type="text" id="nameInput" placeholder="Your Name" required />
+        <input type="email" id="emailInput" placeholder="Your Email" required />
+        <textarea id="messageInput" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+
+      <!-- Message shown after submitting the form -->
+      <p id="formFeedback" class="feedback hidden"></p>
+    </div>
+  </section>
+
+  <!-- 7. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Sahil Khurdi • Thapar • Class 10: 88.8% • Class 12: 83.4%</p>
+    </div>
+  </footer>
+
+  <!-- Link to our external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
